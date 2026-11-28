@@ -40,7 +40,7 @@ Element Tree merupakan struktur yang menghubungkan widget dengan objek yang dike
 
 Render Tree berperan dalam proses pengaturan tata letak, ukuran, posisi, dan proses menggambar elemen pada layar. Ketiga struktur tersebut bekerja bersama agar tampilan aplikasi dapat ditampilkan dan diperbarui dengan baik.
 
-Widget KartuMenu menggunakan StatelessWidget karena informasi nama, harga, dan kategori menu tidak berubah secara langsung melalui interaksi pengguna. Sementara itu, TombolFavorit menggunakan StatefulWidget karena memiliki kondisi yang dapat berubah ketika pengguna menekan ikon favorit. Perubahan tersebut ditangani menggunakan setState() sehingga ikon dapat berubah dan menampilkan SnackBar sebagai pemberitahuan.
+Widget KartuMenu menggunakan StatelessWidget karena informasi nama, harga, dan kategori menu tidak berubah secara langsung melalui interaksi pengguna. Sementara itu, TombolFavorit menggunakan StatefulWidget karena memiliki kondisi yang dapat berubah ketika pengguna menekan ikon favorit. Perubahan tersebut ditangani menggunakan setState() sehingga ikon dapat berubah dan menampilkan SnackBar sebagai pemberitahuan.Pemisahan ini membuat pengelolaan tampilan dan interaksi pengguna menjadi lebih terstruktur.
 
 ## 6. Pengujian
 
